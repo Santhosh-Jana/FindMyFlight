@@ -1,0 +1,87 @@
+.mainsearchbox{
+    display: flex;
+    margin: 15px 20px ;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     width: 770px;
+}
+
+
+
+
+
+
+/* Main container */
+.findflight {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px ;
+}
+
+/* Form labels */
+.findflight label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Input fields */
+.findflight input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.findflight input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.5);
+}
+
+/* Search button */
+.findflight button {
+
+  background: #4caf50;
+  color: white;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 6px;
+  margin: 10px 0px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s ease-in-out;
+}
+
+.findflight button:hover {
+  background: #45a049;
+}
+
+/* Left image box */
+.imgbox {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+
+  max-width: 320px;
+}
+
+.imgbox img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 1px 1px 10px gray;
+  margin: 10px 10px 0 0 ;
+}
+
+/* Layout for image and search side by side */
+.search-section {
+  display: flex;
+  gap: 20px;
+}

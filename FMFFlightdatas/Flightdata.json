@@ -1,0 +1,146 @@
+{
+    "FlightDatas" :[
+        {
+            "flight_id":"AF202",
+            "airline":"Indico",
+            "desparture":{
+                "airport":"MAA",
+                "city":"Chennai",
+                "Country":"INDIA",
+                "date":"2025-09-15",
+                "Time":"10:00 am"
+            },
+            "arrival":{
+                "airport":"BOM",
+                "city":"Mumbai",
+                "Country":"INDIA",
+                "date":"2025-09-15",
+                "Time":"01:30 pm"
+            },
+            "cabin_class": "First-class",
+            "price":{
+                "currency":"INR",
+                "amount":"12000"
+            }
+        },
+        {
+            "flight_id":"AF602",
+            "airline":"Air India",
+            "desparture":{
+                "airport":"DEL",
+                "city":"New Delhi",
+                "Country":"INDIA",
+                "date":"2025-09-15",
+                "Time":"06:00 am"
+            },
+            "arrival":{
+                "airport":"BOM",
+                "city":"Mumbai",
+                "Country":"INDIA",
+                "date":"2025-09-16",
+                "Time":"12:30 pm"
+            },
+            "cabin_class": "Economy",
+            "price":{
+                "currency":"INR",
+                "amount":"7000"
+            }
+        },
+        {
+            "flight_id":"Af802",
+            "airline":"Qatar Airways",
+            "desparture":{
+                "airport":"BOM",
+                "city":"Mumbai",
+                "Country":"INDIA",
+                "date":"2025-09-16",
+                "Time":"12:00 pm"
+            },
+            "arrival":{
+                "airport":"PNQ",
+                "city":"Pune",
+                "Country":"INDIA",
+                "date":"2025-09-16",
+                "Time":"04:55 pm"
+            },
+            "cabin_class": "First-class",
+            "price":{
+                "currency":"INR",
+                "amount":"17000"
+            }
+        },
+        {
+            "flight_id":"Af1203",
+            "airline":"SpiceJet",
+            "desparture":{
+                "airport":"MAA",
+                "city":"Chennai",
+                "Country":"INDIA",
+                "date":"2025-09-16",
+                "Time":"06:00 pm"
+            },
+            "arrival":{
+                "airport":"PNQ",
+                "city":"Pune",
+                "Country":"INDIA",
+                "date":"2025-09-16",
+                "Time":"08:55 pm"
+            },
+            "cabin_class": "sec-class",
+            "price":{
+                "currency":"INR",
+                "amount":"10000"
+            }
+        },
+        {
+            "flight_id":"AF203",
+            "airline":"Indico",
+            "desparture":{
+                "airport":"MAA",
+                "city":"Chennai",
+                "Country":"INDIA",
+                "date":"2025-09-11",
+                "Time":"10:00 am"
+            },
+            "arrival":{
+                "airport":"Rajiv-Gandhi-International-Airport",
+                "city":"hyderabad",
+                "Country":"INDIA",
+                "date":"2025-09-11",
+                "Time":"01:30 pm"
+            },
+            "cabin_class": "First-class",
+            "price":{
+                "currency":"INR",
+                "amount":"16000"
+            } 
+        },
+        {
+            "flight_id":"AF403",
+            "airline":"Qatar Airways",
+            "desparture":{
+                "airport":"BOM",
+                "city":"Mumbai",
+                "Country":"INDIA",
+                "date":"2025-09-11",
+                "Time":"10:00 am"
+            },
+            "arrival":{
+                "airport":"Rajiv-Gandhi-International-Airport",
+                "city":"hyderabad",
+                "Country":"INDIA",
+                "date":"2025-09-11",
+                "Time":"01:30 pm"
+            },
+            "cabin_class": "First-class",
+            "price":{
+                "currency":"INR",
+                "amount":"11000"
+            }
+        }
+            
+        
+    ]
+}
+
+

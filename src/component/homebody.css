@@ -1,0 +1,332 @@
+.hero-section {
+  position: relative;
+  margin-top: 15px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  /* Dark overlay */
+}
+
+.search-bar {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.search-btn {
+  font-size: 20px;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+form label {
+  font-size: 0.9rem;
+}
+
+#cont1 {
+
+  position: relative;
+  top: 80px;
+}
+
+#fmfsearch {
+  position: absolute;
+  bottom: 20px;
+}
+
+
+.cta-card p {
+  font-size: larger;
+
+}
+
+.cta-card {
+  display: flex;
+  position: absolute;
+  bottom: 40px;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  padding: 16px 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+/* Button styles */
+.cta-btn {
+  background: #1f8a50;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #27ae60;
+}
+
+/* Animation effect on click */
+.cta-btn:active span {
+  animation: slideArrow 0.4s ease;
+}
+
+@keyframes slideArrow {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateX(10px);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+
+/*popuarcity*/
+.popularcity {
+  padding: 40px 20px;
+  margin-top: 100px;
+  background: #fff;
+}
+
+.popularcity h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.route-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.route-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.route-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.route-info {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  color: #fff;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.route-info h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.route-info p {
+  font-size: 0.9rem;
+  margin: 2px 0 0;
+}
+
+/* Hover effect */
+.route-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 3rem 0;
+  text-align: center;
+  margin-top: 90px;
+}
+
+.feature {
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #ffb400;
+  /* golden yellow */
+  margin-bottom: 0.8rem;
+}
+
+.feature h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.feature p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+
+
+
+
+
+
+
+
+/* Sky Blue Offer Section */
+.offer-section {
+  background: linear-gradient(to right, #1e88e5, #42a5f5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  color: white;
+  border-radius: 8px;
+  margin: 60px;
+
+}
+
+.offer-content {
+  max-width: 50%;
+}
+
+.offer-content h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.offer-content p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.offer-content button {
+  background: white;
+  color: black;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.offer-content button:hover {
+  background: #f5f5f5;
+  transform: translateX(10px);
+}
+
+.offer-image img {
+  width: 380px;
+  border-radius: 5px;
+  position: relative;
+  right: 70px;
+  top: 30px;
+}
+
+/* Footer */
+.footer {
+  background-color: #009688;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 50px;
+  margin-top: 50px;
+}
+
+.footer-left h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.footer-right h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-right ul li {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-right ul li:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .offer-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .offer-content {
+    max-width: 100%;
+  }
+
+  .offer-image img {
+    margin-top: 15px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right {
+    margin-top: 20px;
+  }
+}
